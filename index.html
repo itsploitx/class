@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <nav class="menu">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Posts</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Post App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Post App</h1>
+
+      <form id="postForm">
+        <input type="text" id="title" placeholder="Post Title" required />
+        <textarea
+          id="content"
+          placeholder="Write your post..."
+          required
+        ></textarea>
+        <button type="submit">Add Post</button>
+      </form>
+
+      <div id="posts"></div>
+    </div>
+    <footer class="footer">
+      <p>&copy; 2025 Post App. All rights reserved.</p>
+    </footer>
+    <!-- Firebase -->
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
